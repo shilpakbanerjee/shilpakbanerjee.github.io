@@ -11,7 +11,7 @@ and GitHub Pages republishes the site within a minute or two.
 | File | What it holds |
 | --- | --- |
 | `index.html` | Home: introduction, research summary, contact, profile links |
-| `research.html` | Publications, preprints, talks, minicourses and panel discussions |
+| `research.html` | Publications, preprints, talks and mini-courses |
 | `teaching.html` | Students supervised and courses taught |
 | `cv.html` | Employment, education, profiles |
 | `seminars.html` | The Recurrent ETDS Seminar |
@@ -27,8 +27,8 @@ and GitHub Pages republishes the site within a minute or two.
 at the top of the right list, and change the year, title, authors, venue and links.
 Moving a preprint to "Journal articles" is a cut and paste.
 
-**Add a talk.** In `research.html`, add a line to the right year inside the *Talks,
-minicourses and panel discussions* section (or copy a whole `<div class="year-group">` for a new year):
+**Add a talk.** In `research.html`, add a line to the right year inside the *Talks and
+mini-courses* section (or copy a whole `<div class="year-group">` for a new year):
 
 ```html
 <li class="entry"><span class="entry-when">Nov</span><span class="entry-what">Seminar, <span class="where">Institute name, City</span></span></li>
